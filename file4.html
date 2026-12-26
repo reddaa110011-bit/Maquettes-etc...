@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+        }
+        nav{
+            display:flex;
+            gap:15px;
+        }
+        #div1{
+            border:1px solid rgb(27, 142, 142);
+            color:white;
+            height:50px;
+            width:70px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(27, 142, 142);
+            border-radius: 10px;
+            
+        }
+        .div2{
+            height:50px;
+            width:70px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #child1{
+            background-image: url(https://wallpaperaccess.com/full/1194086.jpg);
+            height:450px;
+            width:70%;
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            border-radius: 15px;
+            padding:50px;
+        }
+        .child2{
+            border:1px solid rgb(196, 196, 196);
+            height:125px;
+            width:100%;
+            margin-bottom: 35px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 5px rgb(196, 196, 196);
+            display:flex;
+            gap:20px;
+            align-items: center;
+            
+        }
+        #parent1{
+            display: flex;
+            gap:15px;
+            
+        }
+        .icon2{
+            font-size: 50px;
+        }
+        .dd{
+            border: 1px solid black;
+            height:500px;
+            width:32%;
+            border-radius: 10px;
+            box-shadow: 3px 3px 3px black;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <i class="bi bi-tsunami" style="font-size:60px;background-color:rgb(229, 201, 101) ;color:white;border-radius: 50%;"></i>
+    <nav>
+        <div class="div2">Destinations</div>
+        <div class="div2">Tours</div>
+        <div class="div2">About</div>
+        <div id="div1">Sign in</div>
+    </nav>
+</header>
+<br><br>
+<main>
+    <div id="parent1">
+        <div id="child1">
+            <h1 style="font-size: 50px;">Discover Your Paradise:Beach Tours & Getaways</h1>
+            <br><br>
+            <p style="font-size: 15px;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem, 
+hic! Nisi voluptatem veritatis mollitia temporibus!</p>
+            <br><br>
+            <div style="background-color: rgb(17, 142, 148);width:140px;height:40px;border-radius: 15px;display:flex;justify-content: center;align-items: center;gap:5px;box-shadow: 3px 3px 2px 3px rgb(233, 206, 83);">Explore Now   <i class="bi bi-arrow-right" style="color:rgb(17, 142, 148);background-color: rgb(233, 206, 83);font-size: 30px;border-radius: 15px;"></i></div>
+        </div>
+        <div style="width:28%;">
+            <div class="child2">
+                <i class="bi bi-brightness-high-fill icon2"></i>
+                <div><h3>Top Destinations</h3>
+                <p>Lorem, ipsum dolor.</p></div>
+                
+            </div>
+            
+            <div class="child2">
+                <i class="bi bi-tsunami icon2"></i>
+                <div><h3>Various Offers</h3>
+                <p>Lorem ipsum dolor sit.</p></div>
+                
+            </div>
+            
+            <div class="child2">
+                
+                <i class="bi bi-tree-fill icon2"></i>
+                <div><h3>Special Offers</h3>
+                <p>Amet consectetur adipisicing elit.</p></div>
+                
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div style="display: flex;gap:10px;justify-content: center;">
+        <div class="dd" style="padding:5px;">
+            <img src="https://www.bing.com/th/id/OIP.N21meVTBwQROG4151Mt62wHaE8?w=219&h=152&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2" alt="Beach" style="border-radius: 10px;width:100%;height:300px;">
+            <h3>Beach Resort</h3>
+            <p>Lorem ipsum dolor sit.</p>
+            <div style="display: flex;justify-content: space-between;align-items: center;">
+                <p style="color: rgb(104, 156, 159);font-size: 20px;">200$</p>
+                <div style="background-color: rgb(42, 173, 169);color:white;height:30px;width:90px;display: flex;justify-content: center;align-items: center; border-radius: 10px;box-shadow: 2px 2px 2px 2px rgb(233, 206, 83);">Book Trip</div>
+            </div>
+        </div>
+        <div class="dd" style="padding:5px;">
+            <img src="https://th.bing.com/th/id/OIP.rgr-mZOSvf9IPWXDxEdtQQHaE8?w=231&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Beach" style="border-radius: 10px;width:100%;height:300px;">
+            <h3>Coral Reef</h3>
+            <p>Lorem ipsum dolor sit.</p>
+            <div style="display: flex;justify-content: space-between;align-items: center;">
+                <p style="color: rgb(104, 156, 159);font-size: 20px;">400$</p>
+                <div style="background-color: rgb(42, 173, 169);color:white;height:30px;width:90px;display: flex;justify-content: center;align-items: center; border-radius: 10px;box-shadow: 2px 2px 2px 2px rgb(233, 206, 83);">Book Trip</div>
+            </div>
+        </div>
+        <div class="dd" style="padding:5px;">
+            <img src="https://th.bing.com/th/id/OIP.t0emFGYy57Aclx6Ft5cbFAHaE8?w=303&h=200&c=7&r=0&o=7&pid=1.7&rm=3" alt="Beach" style="border-radius: 10px;width:100%;height:300px;">
+            <h3>Sunset Cruise</h3>
+            <p>Lorem ipsum dolor sit.</p>
+            <div style="display: flex;justify-content: space-between;align-items: center;">
+                <p style="color: rgb(104, 156, 159);font-size: 20px;">200$</p>
+                <div style="background-color: rgb(42, 173, 169);color:white;height:30px;width:90px;display: flex;justify-content: center;align-items: center; border-radius: 10px;box-shadow: 2px 2px 2px 2px rgb(233, 206, 83);">Book Trip</div>
+            </div>
+        </div>
+    </div>
+</main>
+</body>
+</html>

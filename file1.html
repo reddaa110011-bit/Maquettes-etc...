@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background-color:rgb(22, 59, 70);
+            color:white;
+            
+            
+        }
+        body{
+            margin:0;
+        }
+        nav{
+            display:flex;
+            justify-content: space-between;
+            
+        }
+        .a{
+            height:20px;
+            width:100px;
+            
+        }
+        #mountains{
+            
+            background-image: url(https://images.pexels.com/photos/40567666/pexels-photo-40567666.jpeg);
+            background-size: 100% 100% ;
+            width:100%;
+            height:500px;
+            display:flex;
+            color:white;
+            justify-content:center;
+            align-items: center;
+        }
+        #mountains2{
+            border:1px solid rgb(22, 59, 70);
+            background-color: rgb(22, 59, 70);
+            border-radius:25px;
+            height:180px;
+            width:500px;
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+        .ville{
+            width:280px;
+            height:250px;
+            border:1px solid grey;
+            border-radius:10px;
+            display:flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            padding:5px;
+            box-shadow: 3px 3px 3px grey;
+            
+        }
+        #container{
+            display:flex;
+            justify-content:space-evenly;
+        }
+        #Ma{
+            display:flex;
+            margin:10px;
+            gap:5px;
+        }
+        #Ma2{
+            background-image: url(https://th.bing.com/th/id/OIP.DsOAIiI1XyORN9W_MtaApQHaEq?w=279&h=180&c=7&r=0&o=7&pid=1.7&rm=3);
+            background-size: 100% 100%;
+            width:300px;
+            height:150px;
+            border-radius:20px;
+            padding:5px;
+            
+        }
+        footer{
+            display:flex;
+            color:white;
+            width:100%;
+            height:80px;
+            background-color:rgb(22, 59, 70);
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="padding:0 15px;">Explore Maroc</h1>
+        <nav>
+            <div class="a">Accueil</div>
+            <div class="a">Destinations</div>
+            <div class="a">Contact</div>
+        </nav>
+    </header>
+    <main>
+    <div id="mountains">
+        <div id="mountains2">
+            <h1>Decouvrez la beaute du Maroc</h1>
+            <p>Des paysages et des experiences inoubliables</p>
+            <button style="color:white;background-color:rgb(217, 119, 6);border:1px solid rgb(217, 119, 6);border-radius:25px;width:80px">Explorer</button>
+        </div>
+    </div>
+    <h1 style="color:rgb(22, 59, 70);text-align: center;">Nos destinations</h1>
+    <div id="container">
+    <div class="ville">
+        <div style="width:250px;height:100px; background-image: url(https://th.bing.com/th/id/OIP.45l1FrG0M6-YneQ-xNP76wHaFS?bgcl=1d6501&r=0&o=7&dpr=2&pid=ImgRC&rm=3) ;background-size: 100% 100%; margin:5px;border-radius: 15px;"></div>
+        <h2>Essaouira</h2>
+        <p>La ville des vents.</p>
+        <button style="color:white;background-color:rgb(22, 59, 70); border-radius: 10px;border:1px solid rgb(22, 59, 70); width:100px;height:30px;">Decouvrir</button>
+    </div>
+    <div class="ville">
+        <div style="width:250px;height:100px;margin:5px;background-image: url(https://th.bing.com/th/id/OIP.4DIHum2oFxSSczVj0N3gYQHaE8?w=197&h=148&c=7&rs=1&qlt=90&r=0&o=6&pid=acf-sdl);background-size: 100% 100%;border-radius: 15px;"></div>
+        <h2>Chefchaouen</h2>
+        <p>Explorez la ville bleue.</p>
+        <button style="color:white;background-color:rgb(22, 59, 70); border-radius: 10px;border:1px solid rgb(22, 59, 70); width:100px;height:30px;">Decouvrir</button>
+    </div>
+    <div class="ville">
+        <div style="width:250px;height:100px; background-image: url(https://th.bing.com/th/id/OIP.NAK09nAM4XWNPWOCIaw3ZQAAAA?w=310&h=198&c=7&rs=1&bgcl=ffff14&r=0&o=6&pid=AlgoBlockDebug) ;background-size: 100% 100%; margin:5px; border-radius: 15px;"></div>
+        <h2>Merzouga</h2>
+        <p>Une aventure au Sahara.</p>
+        <button style="color:white;background-color:rgb(22, 59, 70); border-radius: 10px;border:1px solid rgb(22, 59, 70); width:100px;height:30px;">Decouvrir</button>
+    </div>
+    </div>
+    <br><br>
+    <h2 style="color:rgb(22, 59, 70)">A propos du Maroc</h2>
+    <div id="Ma">
+        <div id="Ma2"></div>
+        <p>Le Maroc est un pays riche en traditions, en culture et en
+paysages naturels. Entre montagnes, plages et désert, chaque
+région offre une expérience unique aux visiteurs.</p>
+    </div>
+    </main>
+    <footer>
+        <p>&copy lt2026 Explore Maroc - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
