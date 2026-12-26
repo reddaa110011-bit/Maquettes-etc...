@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.2/font/bootstrap-icons.min.css">
+
+    <style>
+        #wheel{
+            background: conic-gradient(lightgreen,rgb(241, 241, 164),rgb(255, 210, 126),pink,rgb(255, 100, 255),rgb(167, 255, 255),lightgreen);
+            border-radius:50%;
+            height:80px;
+            width:80px;
+        }
+        body{
+            margin: 0;
+            background-color:rgb(244, 246, 250);
+        }
+        header{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(to left,rgb(72, 92, 176),rgb(21, 36, 68));
+            color:white;
+            padding:5px;
+            
+        }
+        nav{
+            display:flex;
+            gap:80px;
+            color:white;
+            background-color: rgb(21, 34, 62);
+            justify-content: center;
+            align-items: center;
+            height:50px;
+        }
+        
+        #DesignDev{
+            display:flex;
+            height:auto;
+            margin:10px;
+            justify-content: center;
+            gap: 20px;
+            color: rgb(25, 43, 75);
+            
+        }
+        
+#Multimedia {
+    
+    padding: 10px 25px;
+    color: rgb(25, 43, 75);
+}
+
+#Multimedia h2 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+#MediaContent {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.MediaCard {
+    background-color: white;
+    width: 50%;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.MediaCard h3 {
+    margin: 3px 0 5px;
+    font-size: 17px;
+}
+
+.MediaCard p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: rgb(75, 95, 130);
+}
+
+.Video {
+    background-color: rgb(37, 61, 99);
+    height: 80px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    color: white;
+}
+
+.Video div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.Audio {
+    background-color: rgb(232, 237, 245);
+    height: 40px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    gap: 15px;
+    font-size: 14px;
+    margin: 7px 0 15px;
+}
+
+.Progress {
+    height: 3px;
+    background-color: rgb(170, 190, 215);
+    flex: 1;
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+        <h1 style="font-size: 40px;">Tech Horizon</h1>
+        <p>Le magazine de numerique et de la creativite web</p>
+        </div>
+        <div id="wheel"></div> 
+    </header>
+    <nav>
+            <div>Accueil</div>
+            <div>Articles</div>
+            <div>Multimedia</div>
+            <div>Contact</div>
+    </nav>
+    <main>
+    <div id="ALaUne">
+        <br>
+        <h2 style="margin:0 5px;font-size: 35px;color: rgb(25, 43, 75);">À la une</h2>
+        <br>
+        <div id="DesignDev" >
+            <div style="width:48%;height:100%;position:relative;">
+                <div style="width:100%;height:150px;background: radial-gradient(rgb(254, 209, 148),rgb(48, 51, 109));"></div>
+                <div style="width:120px;height:30px;position:absolute;background-color: rgb(25, 43, 75);color:white;display:flex;justify-content: center;align-items: center;border-radius:10px;top:10px;left:10px;">Design CSS</div>
+                <p style="padding:0 10px;">Illustration : couleurs et lumiere</p>
+                <div style="background-color: white;padding:0 10px">
+                    <h2>Creer des interfaces modernes</h2>
+                    <div style="display:flex;justify-content: space-between;align-items: center;">
+                        <i class="bi bi-css" style="font-size: 50px;padding:10px"></i>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore placeat qui perspiciatis ipsam dicta tenetur sed illo repellat eos iure, fugiat, voluptatum ut facere at, quos repellendus assumenda rem! Doloribus.
+                        Dicta vero hic repellat </p>
+                    </div>
+                </div>
+            </div>
+            <div style="width:48%;height:100%;position:relative;">
+                <div style="width:100%;height:150px;background: conic-gradient(green,yellow,orange,pink,purple,cyan,green);"></div>
+                <div style="width:120px;height:30px;position:absolute;background-color: rgb(25, 43, 75);color:white;display:flex;justify-content: center;align-items: center;border-radius:10px;top:10px;left:10px;">Developpement</div>
+                <p style="padding:0 10px;">Illustration : cercle chromatique</p>
+                <div style="background-color: white;padding:0 10px">
+                    <h2>Organiser une page HTML5</h2>
+                    <div style="display:flex;justify-content: space-between;align-items: center;">
+                        
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore placeat qui perspiciatis ipsam dicta tenetur sed illo repellat eos iure, fugiat, voluptatum ut facere at, quos repellendus assumenda rem! Doloribus.
+                        Dicta vero hic repellat quibusdam nihil accusamus rerum est, ad dolore adipisci dolores? Dolorum, nemo dolor ea perferendis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+<div id="Multimedia">
+    <h2>Espace multimédia</h2>
+
+    <div id="MediaContent">
+
+        <div class="MediaCard">
+            <h3>Tutoriel vidéo</h3>
+
+            <div class="Video">
+                <div>
+                    <span>Lecture</span>
+                    <span>0:00</span>
+                    <div class="Progress"></div>
+                </div>
+            </div>
+
+            <p>Introduction aux dégradés CSS3</p>
+        </div>
+
+        <div class="MediaCard">
+            <h3>Podcast numérique</h3>
+
+            <p>Les nouveautés du développement web</p>
+
+            <div class="Audio">
+                <span>Lecture</span>
+                <span>0:00</span>
+                <div class="Progress"></div>
+            </div>
+
+            <p>Épisode : les bases du design web</p>
+        </div>
+
+    </div>
+</div>
+    <footer style="display: flex;justify-content: space-between;align-items: center;height:30px;background-color: rgb(21, 34, 62);color:white;padding:10px;">
+        <p>&copy Tech Horizon</p>
+        <p>contact@tech-horizon.example</p>
+    </footer>
+    </main>
+</body>
+</html>
