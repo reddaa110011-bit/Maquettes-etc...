@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Client:</legend>
+            <table>
+                <tr>
+                    <td><p>Civilite</p></td>
+                    <td>
+                        <input type="radio" name="civilite1">
+                        <label for="civilite1">Mademoiselle</label>
+                        <input type="radio" name="civilite2">
+                        <label for="civilite2">Madame</label>
+                        <input type="radio" name="civilite3" checked>
+                        <label for="civilite3">Monsieur</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>Nom / Prenom</p></td>
+                    <td>
+                    <input type="text">
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>Address</p></td>
+                    <td>
+                        <textarea cols="25" rows="5"  >Rue No
+Boite Postale</textarea>
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>No postal / Localite</p></td>
+                    <td>
+                        <input type="text"><br>
+                        <input type="text" value="Laussanne">
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>Pays</p></td>
+                    <td>
+                        <select>
+                            <option value="Maroc">Maroc</option>
+                            <option value="France">France</option>
+                            <option value="USA">USA</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>Platforme(s)</p></td>
+                    <td>
+                        <input type="checkbox" name="win" id="win" checked>
+                        <label for="win">Windows</label>
+                        <input type="checkbox" name="mac" id="mac" checked>
+                        <label for="mac">Macintosh</label>
+                        <input type="checkbox" name="lin" id="lin">
+                        <label for="lin">Unix</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>Applications</p></td>
+                    <td>
+                        
+
+                <select multiple>
+                    <optgroup label="Bureautique">
+                        <option value="SGBD">SGBD</option>
+                        <option value="DAO">DAO</option>
+                    </optgroup>
+
+                    <optgroup label="Internet">
+                        <option value="Statistiques">Statistiques</option>
+                    </optgroup>
+                </select>
+                    </td>
+                </tr>
+                
+            </table>
+        </fieldset>
+        <div style="display: flex; justify-content: center; gap: 10px;">
+        <button type="submit">Soumettre formulaire</button>
+        <button type="reset">Effacer</button>
+        </div>
+    </form>
+</body>
+</html>
