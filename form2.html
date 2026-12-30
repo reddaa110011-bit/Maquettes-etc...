@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        body{
+            background-color: rgb(239, 239, 239);
+            margin:0;
+        }
+        b{
+            text-decoration: underline;
+        }
+        header{
+            height:100px;
+            background-color: rgb(161, 203, 223);
+        }
+        main{
+            margin-top: 120px;
+            margin-bottom: 120px;
+            
+        }
+        form{
+            
+            display:flex;
+            justify-content: space-between;
+            flex-direction: column;
+           align-items: center;
+            gap:20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="margin:0;">Cross-browser HTML5 forms</h1>
+        <p>with <b>Webforms2</b>, <b>Modernizr</b>, <b>jQuery UI</b> and other jQuery Plugins.</p>
+    </header>
+    
+    <main >
+        <form action="">
+        <div style="display:flex;gap:20px;justify-content: space-between;">
+            <p>Slider</p>
+            <div style="display:flex;gap:10px;">
+            <input type="range" min="0" max="100" value="0" id="slider" style="width:300px;">
+            <p id="pa"></p>
+            </div>
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>Numeric spinner</p>
+            <input type="number" style="height:20px;">
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>Date picker</p>
+            <input type="date" style="height:20px;">
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>Color picker</p>
+            <input type="color" style="height:20px;">
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>Text field with placeholder</p>
+            <input type="text" style="height:20px;" placeholder='Insert your text here'>
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>URL field</p>
+            <input type="url" style="height:20px;" placeholder='http://net.tutsplus.com/'>
+        </div>
+        <div style="display:flex;gap:20px;justify-content: center;align-items: center;">
+            <p>Email field</p>
+            <input type="email" style="height:20px;" placeholder='contact@ghinda.net'>
+        </div>
+        <button style="width:100px;height:30px;">Submit form</button>
+        </form>
+
+        
+    </main>
+    <footer style="background-color: rgb(196, 196, 196);height:150px;position: relative;width:100%">
+        <p style="font-size: 20px;position: absolute;left:0;top:0;width:30%;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa, ea?</p>
+        <p style="font-size: 20px;position: absolute;right:0;bottom:0;width:30%">Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam soluta maiores asperiores iure dolor aperiam?
+        </p>
+    </footer>
+</body>
+<script>
+        let sliderr=document.getElementById('slider');
+        let paa=document.getElementById('pa');
+        sliderr.addEventListener('input', function() {
+        paa.innerHTML = sliderr.value;
+        });
+    </script>
+</html>
